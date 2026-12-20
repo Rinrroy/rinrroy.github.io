@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pexiov v1.6.97 · 澪洛依</title><meta name="description" content="Pexiov v1.6.97：漫画气泡翻译、特辑分享与搜索热度优化。"><meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#131615" media="(prefers-color-scheme: dark)"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta property="og:title" content="Pexiov v1.6.97 · 澪洛依"><meta property="og:description" content="Pexiov v1.6.97：漫画气泡翻译、特辑分享与搜索热度优化。"><meta property="og:type" content="website"><script>
+      (function () {
+        var saved = null;
+        try {
+          saved = localStorage.getItem('theme');
+        } catch (e) {}
+        var dark =
+          saved === 'dark' ||
+          (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.B-xACEgp.css"></head><body><header class="site-header"><div class="container"><a class="brand" href="/"><img src="/avatar.jpg" alt="" width="30" height="30"><span>Rinrroy</span></a><div class="header-actions"><nav class="nav" aria-label="主导航"><a href="/">首页</a><a href="/projects/">项目</a><a href="/blog/" aria-current="page">日志</a><a href="/donate/">支持</a><a href="/about/">关于</a></nav><button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换深色模式" title="切换深浅色"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"></circle><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"></path></svg></button></div></div></header><main><div class="container"><article class="article"><a class="back-link" href="/blog/">← 返回日志</a><header><h1>Pexiov v1.6.97：漫画气泡翻译、特辑分享与搜索热度优化</h1><div class="meta"><span>2026-12-19</span><span>更新日志</span><a href="https://github.com/Rinrroy/Pexiov/releases/tag/v1.6.97" target="_blank" rel="noopener">GitHub Release</a></div></header><div class="prose"><p>从 v1.6.92 升级：可以在「我的 → 关于 Pexiov → 检查更新」里下载安装， 或者直接下载 Release 页的 <code>Pexiov-1.6.97.apk</code> 覆盖安装。支持 Android 13 及以上。</p><h2>漫画气泡翻译与嵌字 · v1.6.94–v1.6.97</h2><ul><li>识别为漫画的作品可以在全屏阅读页逐页用 AI 翻译对白，并把译文按气泡原位嵌回画面；支持横排、竖排、连体气泡和异形气泡，深色气泡上的反白字按对比度处理。</li><li>可以随时切换原文与译文、重译当前页、翻译全部页；提供「补译漏字」和提示词优化，失败时保留原译文或原图。</li><li>译文进度按页缓存。译文格式异常、响应截断、服务拒译、请求限流等情况会给出对应提示。</li><li>特辑正文不做翻译，翻译对象是漫画页内对白。</li></ul><h2>pixivision 特辑 · v1.6.93</h2><ul><li>特辑详情顶栏新增分享按钮，可以直接分享原文链接。</li><li>解析「本文标签」；漫画相关标签会高亮并标出「漫画特辑」，点击即可打开对应标签搜索。</li></ul><h2>搜索与热度 · v1.6.97</h2><ul><li>按热度搜索时，登录后在第 1 页刷新账号会员状态；会员可以跟随响应游标继续加载全量热度结果，不再停在 30 条。</li><li>非会员保留热门预览前 30 条；会员状态未确认时，底部会明确提示，避免把日期序当作热度。</li></ul><h2>此前版本回顾 · v1.6.88–v1.6.92</h2><ul><li>修复从「我的 → 登录 pixiv」进入登录页时闪一下，以及 WebView 登录页加载完成前返回整屏闪白的问题。</li><li>五个主页分别保存顶栏折叠与模糊状态；底栏选中态与左右滑动同步；详情页收藏圆钮恢复按压缩放和拖动回弹。</li><li>搜索排序与时间范围会记住上次选择；单列、瀑布流和小说搜索接近底部自动加载更多，失败可点重试。</li></ul><hr><p>安装包：<code>Pexiov-1.6.97.apk</code> · Android 13+ · versionCode 267。 完整说明见 <a href="https://github.com/Rinrroy/Pexiov/releases/tag/v1.6.97" target="_blank" rel="noopener">Release v1.6.97</a>。</p></div></article></div></main><footer class="site-footer"><div class="container"><span>© 2026 澪洛依 · Rinrroy</span></div></footer><script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = next;
+          try {
+            localStorage.setItem('theme', next);
+          } catch (e) {}
+        });
+      })();
+    </script></body></html>
